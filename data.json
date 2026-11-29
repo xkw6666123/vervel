@@ -5,6 +5,22 @@
              },
     "articles":  [
                      {
+                         "id":  "20261129_058",
+                         "title":  "IG官宣Assum选手离队",
+                         "summary":  "【bilibili 热搜】IG官宣Assum选手离队",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-11-29",
+                         "time":  "20:26",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差",
+                                      "爆款"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=IG%E5%AE%98%E5%AE%A3Assum%E9%80%89%E6%89%8B%E7%A6%BB%E9%98%9F",
+                         "likes":  49241,
+                         "comments":  2896
+                     },
+                     {
                          "id":  "20261129_017",
                          "title":  "曼联主场0:4不敌布伦特福德",
                          "summary":  "【抖音】曼联主场0:4不敌布伦特福德",
@@ -3483,5 +3499,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-11-29T16:03:55+08:00"
+    "updated_at":  "2026-11-29T17:25:47+08:00"
 }

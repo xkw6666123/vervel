@@ -183,6 +183,66 @@
                          "date":  "2026-11-30"
                      },
                      {
+                         "id":  "20261203_029",
+                         "title":  "中国篮球协会声明",
+                         "summary":  "【微博】中国篮球协会声明",
+                         "source":  "微博",
+                         "date":  "2026-12-03",
+                         "time":  "10:13",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%AF%AE%E7%90%83%E5%8D%8F%E4%BC%9A%E5%A3%B0%E6%98%8E",
+                         "likes":  256451,
+                         "comments":  32056
+                     },
+                     {
+                         "id":  "20261203_028",
+                         "title":  "建议不要一直穿同一双鞋",
+                         "summary":  "【微博】建议不要一直穿同一双鞋",
+                         "source":  "微博",
+                         "date":  "2026-12-03",
+                         "time":  "08:56",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%A6%81%E4%B8%80%E7%9B%B4%E7%A9%BF%E5%90%8C%E4%B8%80%E5%8F%8C%E9%9E%8B",
+                         "likes":  277013,
+                         "comments":  23084
+                     },
+                     {
+                         "id":  "20261203_024",
+                         "title":  "人形机器兵首次亮相",
+                         "summary":  "【百度热搜】人形机器兵首次亮相",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-03",
+                         "time":  "00:48",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E5%85%B5%E9%A6%96%E6%AC%A1%E4%BA%AE%E7%9B%B8",
+                         "likes":  302322,
+                         "comments":  17783
+                     },
+                     {
+                         "id":  "20261203_013",
+                         "title":  "Knight辟谣休息传闻",
+                         "summary":  "【bilibili 热搜】Knight辟谣休息传闻",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-03",
+                         "time":  "02:41",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=Knight%E8%BE%9F%E8%B0%A3%E4%BC%91%E6%81%AF%E4%BC%A0%E9%97%BB",
+                         "likes":  406631,
+                         "comments":  29045
+                     },
+                     {
                          "id":  "20261203_025",
                          "title":  "王兴兴：人已经打不过机器人了",
                          "summary":  "【今日头条】王兴兴：人已经打不过机器人了",
@@ -3529,5 +3589,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-03T09:02:35+08:00"
+    "updated_at":  "2026-12-03T11:02:55+08:00"
 }

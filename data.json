@@ -184,6 +184,36 @@
                          "date":  "2026-12-02"
                      },
                      {
+                         "id":  "20261205_027",
+                         "title":  "国产第三代电磁枪有何升级",
+                         "summary":  "【bilibili 热搜】国产第三代电磁枪有何升级",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-05",
+                         "time":  "06:39",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E7%AC%AC%E4%B8%89%E4%BB%A3%E7%94%B5%E7%A3%81%E6%9E%AA%E6%9C%89%E4%BD%95%E5%8D%87%E7%BA%A7",
+                         "likes":  277830,
+                         "comments":  15435
+                     },
+                     {
+                         "id":  "20261205_011",
+                         "title":  "灭霸开箱心仪的瓷娃娃",
+                         "summary":  "【贴吧】灭霸开箱心仪的瓷娃娃",
+                         "source":  "贴吧",
+                         "date":  "2026-12-05",
+                         "time":  "22:07",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%81%AD%E9%9C%B8%E5%BC%80%E7%AE%B1%E5%BF%83%E4%BB%AA%E7%9A%84%E7%93%B7%E5%A8%83%E5%A8%83\u0026topic_id=28373187",
+                         "likes":  419653,
+                         "comments":  46628
+                     },
+                     {
                          "id":  "20261205_058",
                          "title":  "唐嫣新剧演技引争议",
                          "summary":  "【今日头条】唐嫣新剧演技引争议",
@@ -3415,5 +3445,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-05T06:02:31+08:00"
+    "updated_at":  "2026-12-05T07:02:13+08:00"
 }

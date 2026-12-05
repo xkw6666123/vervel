@@ -184,6 +184,66 @@
                          "date":  "2026-12-02"
                      },
                      {
+                         "id":  "20261205_029",
+                         "title":  "华人厨师遭美未成年围殴身亡",
+                         "summary":  "【微博】华人厨师遭美未成年围殴身亡",
+                         "source":  "微博",
+                         "date":  "2026-12-05",
+                         "time":  "10:13",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%23%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E9%81%AD%E7%BE%8E%E6%9C%AA%E6%88%90%E5%B9%B4%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%23",
+                         "likes":  254613,
+                         "comments":  16974
+                     },
+                     {
+                         "id":  "20261205_028",
+                         "title":  "BLG运营双标遭Bin粉清算",
+                         "summary":  "【贴吧】BLG运营双标遭Bin粉清算",
+                         "source":  "贴吧",
+                         "date":  "2026-12-05",
+                         "time":  "08:56",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=BLG%E8%BF%90%E8%90%A5%E5%8F%8C%E6%A0%87%E9%81%ADBin%E7%B2%89%E6%B8%85%E7%AE%97\u0026topic_id=28373199",
+                         "likes":  277197,
+                         "comments":  13859
+                     },
+                     {
+                         "id":  "20261205_024",
+                         "title":  "如何评价「全面实行中小学生每天一节体育课」？",
+                         "summary":  "【知乎】如何评价「全面实行中小学生每天一节体育课」？",
+                         "source":  "知乎",
+                         "date":  "2026-12-05",
+                         "time":  "00:48",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.zhihu.com/question/2111751735890928919",
+                         "likes":  310521,
+                         "comments":  51753
+                     },
+                     {
+                         "id":  "20261205_006",
+                         "title":  "特斯拉FSD付费租赁体验",
+                         "summary":  "【微博】特斯拉FSD付费租赁体验",
+                         "source":  "微博",
+                         "date":  "2026-12-05",
+                         "time":  "12:42",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E4%BB%98%E8%B4%B9%E7%A7%9F%E8%B5%81%E4%BD%93%E9%AA%8C",
+                         "likes":  445654,
+                         "comments":  55706
+                     },
+                     {
                          "id":  "20261205_025",
                          "title":  "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
                          "summary":  "【知乎】DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
@@ -3535,5 +3595,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-05T10:16:43+08:00"
+    "updated_at":  "2026-12-05T11:02:42+08:00"
 }

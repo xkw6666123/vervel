@@ -184,6 +184,51 @@
                          "date":  "2026-12-02"
                      },
                      {
+                         "id":  "20261205_050",
+                         "title":  "特斯拉FSD在华售价",
+                         "summary":  "【百度热搜】特斯拉FSD在华售价",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-05",
+                         "time":  "04:10",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E5%94%AE%E4%BB%B7",
+                         "likes":  97325,
+                         "comments":  10813
+                     },
+                     {
+                         "id":  "20261205_036",
+                         "title":  "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
+                         "summary":  "【知乎】VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
+                         "source":  "知乎",
+                         "date":  "2026-12-05",
+                         "time":  "00:12",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.zhihu.com/question/2111882333594968803",
+                         "likes":  216241,
+                         "comments":  10812
+                     },
+                     {
+                         "id":  "20261205_014",
+                         "title":  "绿龙新加坡Major Vlog",
+                         "summary":  "【bilibili 热搜】绿龙新加坡Major Vlog",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-05",
+                         "time":  "04:58",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E7%BB%BF%E9%BE%99%E6%96%B0%E5%8A%A0%E5%9D%A1Major+Vlog",
+                         "likes":  398506,
+                         "comments":  24906
+                     },
+                     {
                          "id":  "20261205_047",
                          "title":  "唐嫣新剧一个月房贷还八万",
                          "summary":  "【微博】唐嫣新剧一个月房贷还八万",
@@ -3460,5 +3505,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-05T08:02:43+08:00"
+    "updated_at":  "2026-12-05T09:04:55+08:00"
 }

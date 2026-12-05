@@ -5,6 +5,35 @@
              },
     "articles":  [
                      {
+                         "id":  7713257282831161585,
+                         "blogger_name":  "信息黑板报",
+                         "time":  "00:12",
+                         "analysis":  {
+                                          "video_type":  "热点资讯搬运",
+                                          "replicable_tip":  "日期锚点式标题 + 社会热点合集速览，日更节奏",
+                                          "publish_pattern":  "发布 00:12",
+                                          "cover_style":  "新闻截图 + 红色大字标题",
+                                          "keywords":  [
+                                                           "神人TV合集",
+                                                           "看完你能绷住算我输"
+                                                       ]
+                                      },
+                         "title":  "[信息黑板报] 神人TV合集，看完你能绷住算我输",
+                         "tags":  [
+                                      "信息黑板报",
+                                      "信息差",
+                                      "奇葩",
+                                      "神人"
+                                  ],
+                         "url":  "https://www.douyin.com/video/7713257282831161585",
+                         "content_intro":  "神人TV合集，看完你能绷住算我输",
+                         "source":  "blogger",
+                         "comments":  14,
+                         "summary":  "神人TV合集，看完你能绷住算我输",
+                         "likes":  332,
+                         "date":  "2026-12-06"
+                     },
+                     {
                          "id":  7713401790909205811,
                          "blogger_name":  "网吧信息差",
                          "time":  "00:12",
@@ -2799,5 +2828,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-06T00:12:32+08:00"
+    "updated_at":  "2026-12-06T00:12:35+08:00"
 }

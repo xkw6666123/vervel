@@ -212,6 +212,21 @@
                          "date":  "2026-12-05"
                      },
                      {
+                         "id":  "20261207_050",
+                         "title":  "谷歌形式化2.8万篇人类论文",
+                         "summary":  "【bilibili 热搜】谷歌形式化2.8万篇人类论文",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-07",
+                         "time":  "04:10",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%BD%A2%E5%BC%8F%E5%8C%962.8%E4%B8%87%E7%AF%87%E4%BA%BA%E7%B1%BB%E8%AE%BA%E6%96%87",
+                         "likes":  95920,
+                         "comments":  9592
+                     },
+                     {
                          "id":  "20261207_059",
                          "title":  "国乒战胜日本夺冠",
                          "summary":  "【bilibili 热搜】国乒战胜日本夺冠",
@@ -3416,5 +3431,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-07T01:02:57+08:00"
+    "updated_at":  "2026-12-07T02:07:13+08:00"
 }

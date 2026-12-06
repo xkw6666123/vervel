@@ -153,6 +153,21 @@
                          "date":  "2026-12-03"
                      },
                      {
+                         "id":  "20261206_018",
+                         "title":  "北京下雪",
+                         "summary":  "【bilibili 热搜】北京下雪",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-06",
+                         "time":  "12:06",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA",
+                         "likes":  339185,
+                         "comments":  42398
+                     },
+                     {
                          "id":  "20261206_036",
                          "title":  "大同古城落雪氛围感拉满",
                          "summary":  "【抖音】大同古城落雪氛围感拉满",
@@ -3662,5 +3677,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-06T17:02:51+08:00"
+    "updated_at":  "2026-12-06T18:03:05+08:00"
 }

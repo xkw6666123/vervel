@@ -212,6 +212,81 @@
                          "date":  "2026-12-05"
                      },
                      {
+                         "id":  "20261207_053",
+                         "title":  "现在就出发",
+                         "summary":  "【微博】现在就出发",
+                         "source":  "微博",
+                         "date":  "2026-12-07",
+                         "time":  "10:01",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+                         "likes":  69674,
+                         "comments":  6334
+                     },
+                     {
+                         "id":  "20261207_037",
+                         "title":  "网友拆快递手脚脸被玻璃纤维扎伤，商家赔 600 元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办？",
+                         "summary":  "【知乎】网友拆快递手脚脸被玻璃纤维扎伤，商家赔 600 元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办？",
+                         "source":  "知乎",
+                         "date":  "2026-12-07",
+                         "time":  "02:29",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.zhihu.com/question/2111855711206630187",
+                         "likes":  193014,
+                         "comments":  38602
+                     },
+                     {
+                         "id":  "20261207_025",
+                         "title":  "马竞5-6皇家贝蒂斯",
+                         "summary":  "【bilibili 热搜】马竞5-6皇家贝蒂斯",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-07",
+                         "time":  "02:05",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E9%A9%AC%E7%AB%9E5-6%E7%9A%87%E5%AE%B6%E8%B4%9D%E8%92%82%E6%96%AF",
+                         "likes":  298357,
+                         "comments":  18647
+                     },
+                     {
+                         "id":  "20261207_014",
+                         "title":  "AI研究数学的上限究竟在哪",
+                         "summary":  "【bilibili 热搜】AI研究数学的上限究竟在哪",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-07",
+                         "time":  "04:58",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=AI%E7%A0%94%E7%A9%B6%E6%95%B0%E5%AD%A6%E7%9A%84%E4%B8%8A%E9%99%90%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%93%AA",
+                         "likes":  380812,
+                         "comments":  38081
+                     },
+                     {
+                         "id":  "20261207_005",
+                         "title":  "国乒混团世界杯4连冠",
+                         "summary":  "【贴吧】国乒混团世界杯4连冠",
+                         "source":  "贴吧",
+                         "date":  "2026-12-07",
+                         "time":  "10:25",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF4%E8%BF%9E%E5%86%A0\u0026topic_id=28373362",
+                         "likes":  457626,
+                         "comments":  22881
+                     },
+                     {
                          "id":  "20261207_047",
                          "title":  "内塔尼亚胡即将下台",
                          "summary":  "【今日头条】内塔尼亚胡即将下台",
@@ -3582,5 +3657,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-07T09:03:02+08:00"
+    "updated_at":  "2026-12-07T10:03:09+08:00"
 }

@@ -274,6 +274,21 @@
                          "date":  "2026-12-05"
                      },
                      {
+                         "id":  "20261209_036",
+                         "title":  "中国AI模型为何受海外欢迎",
+                         "summary":  "【bilibili 热搜】中国AI模型为何受海外欢迎",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-09",
+                         "time":  "00:12",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BDAI%E6%A8%A1%E5%9E%8B%E4%B8%BA%E4%BD%95%E5%8F%97%E6%B5%B7%E5%A4%96%E6%AC%A2%E8%BF%8E",
+                         "likes":  193420,
+                         "comments":  11377
+                     },
+                     {
                          "id":  "20261209_020",
                          "title":  "流浪地球3首支片段",
                          "summary":  "【bilibili 热搜】流浪地球3首支片段",
@@ -3758,5 +3773,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-09T15:02:48+08:00"
+    "updated_at":  "2026-12-09T16:13:31+08:00"
 }

@@ -274,6 +274,51 @@
                          "date":  "2026-12-05"
                      },
                      {
+                         "id":  "20261209_017",
+                         "title":  "中国女子日本遇袭被打进ICU",
+                         "summary":  "【贴吧】中国女子日本遇袭被打进ICU",
+                         "source":  "贴吧",
+                         "date":  "2026-12-09",
+                         "time":  "10:49",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%90%E6%97%A5%E6%9C%AC%E9%81%87%E8%A2%AD%E8%A2%AB%E6%89%93%E8%BF%9BICU\u0026topic_id=28374040",
+                         "likes":  365958,
+                         "comments":  20331
+                     },
+                     {
+                         "id":  "20261209_016",
+                         "title":  "DDR4内存现货价率先下跌",
+                         "summary":  "【bilibili 热搜】DDR4内存现货价率先下跌",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-09",
+                         "time":  "08:32",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=DDR4%E5%86%85%E5%AD%98%E7%8E%B0%E8%B4%A7%E4%BB%B7%E7%8E%87%E5%85%88%E4%B8%8B%E8%B7%8C",
+                         "likes":  372639,
+                         "comments":  20702
+                     },
+                     {
+                         "id":  "20261209_014",
+                         "title":  "听声音猜歼20",
+                         "summary":  "【bilibili 热搜】听声音猜歼20",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-09",
+                         "time":  "04:58",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E5%90%AC%E5%A3%B0%E9%9F%B3%E7%8C%9C%E6%AD%BC20",
+                         "likes":  390087,
+                         "comments":  39008
+                     },
+                     {
                          "id":  "20261209_028",
                          "title":  "人民日报：厘清房市三大错误认识",
                          "summary":  "【今日头条】人民日报：厘清房市三大错误认识",
@@ -3683,5 +3728,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-09T10:02:18+08:00"
+    "updated_at":  "2026-12-09T11:02:37+08:00"
 }

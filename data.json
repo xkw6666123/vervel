@@ -243,6 +243,66 @@
                          "date":  "2026-12-07"
                      },
                      {
+                         "id":  "20261211_053",
+                         "title":  "以色列政坛迎重大变局",
+                         "summary":  "【百度热搜】以色列政坛迎重大变局",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-11",
+                         "time":  "10:01",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%94%BF%E5%9D%9B%E8%BF%8E%E9%87%8D%E5%A4%A7%E5%8F%98%E5%B1%80",
+                         "likes":  73962,
+                         "comments":  9245
+                     },
+                     {
+                         "id":  "20261211_040",
+                         "title":  "中国制造持续向新向优",
+                         "summary":  "【微博】中国制造持续向新向优",
+                         "source":  "微博",
+                         "date":  "2026-12-11",
+                         "time":  "08:20",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23",
+                         "likes":  181582,
+                         "comments":  30263
+                     },
+                     {
+                         "id":  "20261211_025",
+                         "title":  "OpenAI数学团队为何被曝解散",
+                         "summary":  "【bilibili 热搜】OpenAI数学团队为何被曝解散",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-11",
+                         "time":  "02:05",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=OpenAI%E6%95%B0%E5%AD%A6%E5%9B%A2%E9%98%9F%E4%B8%BA%E4%BD%95%E8%A2%AB%E6%9B%9D%E8%A7%A3%E6%95%A3",
+                         "likes":  318818,
+                         "comments":  35424
+                     },
+                     {
+                         "id":  "20261211_024",
+                         "title":  "美股三大指数全线下挫",
+                         "summary":  "【抖音】美股三大指数全线下挫",
+                         "source":  "抖音",
+                         "date":  "2026-12-11",
+                         "time":  "00:48",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.douyin.com/hot/2796081",
+                         "likes":  296303,
+                         "comments":  16461
+                     },
+                     {
                          "id":  "20261211_059",
                          "title":  "夫妻结伴熬夜半年内双双确诊癌症",
                          "summary":  "【今日头条】夫妻结伴熬夜半年内双双确诊癌症",
@@ -3479,5 +3539,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-11T04:08:41+08:00"
+    "updated_at":  "2026-12-11T10:42:45+08:00"
 }

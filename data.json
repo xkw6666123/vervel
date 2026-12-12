@@ -121,6 +121,51 @@
                          "date":  "2026-12-10"
                      },
                      {
+                         "id":  "20261212_058",
+                         "title":  "当地回应农村白事办席需提前5天报备",
+                         "summary":  "【百度热搜】当地回应农村白事办席需提前5天报备",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-12",
+                         "time":  "20:26",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E5%BD%93%E5%9C%B0%E5%9B%9E%E5%BA%94%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E9%9C%80%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87",
+                         "likes":  39579,
+                         "comments":  2473
+                     },
+                     {
+                         "id":  "20261212_028",
+                         "title":  "IG世界赛纪录片",
+                         "summary":  "【bilibili 热搜】IG世界赛纪录片",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-12",
+                         "time":  "08:56",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=IG%E4%B8%96%E7%95%8C%E8%B5%9B%E7%BA%AA%E5%BD%95%E7%89%87",
+                         "likes":  264108,
+                         "comments":  22009
+                     },
+                     {
+                         "id":  "20261212_024",
+                         "title":  "OpenAI 正式发布 GPT-6.3",
+                         "summary":  "【bilibili 热搜】OpenAI 正式发布 GPT-6.3",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-12",
+                         "time":  "00:48",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=OpenAI+%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83+GPT-6.3",
+                         "likes":  319199,
+                         "comments":  53199
+                     },
+                     {
                          "id":  "20261212_053",
                          "title":  "农村白事办席提前5天报备引质疑",
                          "summary":  "【今日头条】农村白事办席提前5天报备引质疑",
@@ -3423,5 +3468,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-12T09:03:28+08:00"
+    "updated_at":  "2026-12-12T10:03:18+08:00"
 }

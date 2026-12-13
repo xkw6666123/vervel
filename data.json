@@ -123,6 +123,66 @@
                          "date":  "2026-12-12"
                      },
                      {
+                         "id":  "20261214_046",
+                         "title":  "AI能够建立数学理论吗",
+                         "summary":  "【bilibili 热搜】AI能够建立数学理论吗",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-14",
+                         "time":  "20:02",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=AI%E8%83%BD%E5%A4%9F%E5%BB%BA%E7%AB%8B%E6%95%B0%E5%AD%A6%E7%90%86%E8%AE%BA%E5%90%97",
+                         "likes":  113379,
+                         "comments":  14172
+                     },
+                     {
+                         "id":  "20261214_031",
+                         "title":  "NAVI vs FURIA 新加坡Major",
+                         "summary":  "【bilibili 热搜】NAVI vs FURIA 新加坡Major",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-14",
+                         "time":  "14:47",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=NAVI+FURIA",
+                         "likes":  248624,
+                         "comments":  12431
+                     },
+                     {
+                         "id":  "20261214_025",
+                         "title":  "礼兵分列红毯两侧欢迎习主席",
+                         "summary":  "【百度热搜】礼兵分列红毯两侧欢迎习主席",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-14",
+                         "time":  "02:05",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD",
+                         "likes":  285503,
+                         "comments":  19033
+                     },
+                     {
+                         "id":  "20261214_024",
+                         "title":  "奥迪A6L降至26万",
+                         "summary":  "【微博】奥迪A6L降至26万",
+                         "source":  "微博",
+                         "date":  "2026-12-14",
+                         "time":  "00:48",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%23%E5%A5%A5%E8%BF%AAA6L%E9%99%8D%E8%87%B326%E4%B8%87%23",
+                         "likes":  306776,
+                         "comments":  23598
+                     },
+                     {
                          "id":  "20261214_050",
                          "title":  "穿了和穿搭是两回事",
                          "summary":  "【抖音】穿了和穿搭是两回事",
@@ -3319,5 +3379,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-14T02:03:42+08:00"
+    "updated_at":  "2026-12-14T03:56:35+08:00"
 }

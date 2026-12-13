@@ -123,6 +123,66 @@
                          "date":  "2026-12-12"
                      },
                      {
+                         "id":  "20261214_050",
+                         "title":  "穿了和穿搭是两回事",
+                         "summary":  "【抖音】穿了和穿搭是两回事",
+                         "source":  "抖音",
+                         "date":  "2026-12-14",
+                         "time":  "04:10",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.douyin.com/hot/2799730",
+                         "likes":  96431,
+                         "comments":  7417
+                     },
+                     {
+                         "id":  "20261214_049",
+                         "title":  "AI时代的学术成果该归谁",
+                         "summary":  "【bilibili 热搜】AI时代的学术成果该归谁",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-14",
+                         "time":  "02:53",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=AI%E6%97%B6%E4%BB%A3%E7%9A%84%E5%AD%A6%E6%9C%AF%E6%88%90%E6%9E%9C%E8%AF%A5%E5%BD%92%E8%B0%81",
+                         "likes":  95740,
+                         "comments":  6382
+                     },
+                     {
+                         "id":  "20261214_038",
+                         "title":  "一起秒懂G20",
+                         "summary":  "【微博】一起秒懂G20",
+                         "source":  "微博",
+                         "date":  "2026-12-14",
+                         "time":  "04:46",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20%23",
+                         "likes":  190222,
+                         "comments":  10011
+                     },
+                     {
+                         "id":  "20261214_013",
+                         "title":  "习近平抵达美国迈阿密",
+                         "summary":  "【抖音】习近平抵达美国迈阿密",
+                         "source":  "抖音",
+                         "date":  "2026-12-14",
+                         "time":  "02:41",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.douyin.com/hot/2803753",
+                         "likes":  389350,
+                         "comments":  77870
+                     },
+                     {
                          "id":  "20261214_059",
                          "title":  "比尔盖茨马斯克交锋的背后",
                          "summary":  "【bilibili 热搜】比尔盖茨马斯克交锋的背后",
@@ -3259,5 +3319,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-14T01:03:27+08:00"
+    "updated_at":  "2026-12-14T02:03:42+08:00"
 }

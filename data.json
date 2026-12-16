@@ -208,6 +208,51 @@
                          "date":  "2026-12-13"
                      },
                      {
+                         "id":  "20261216_050",
+                         "title":  "莱文特的数学成果能超过OpenAI吗",
+                         "summary":  "【bilibili 热搜】莱文特的数学成果能超过OpenAI吗",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-16",
+                         "time":  "04:10",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
+                         "likes":  96130,
+                         "comments":  5059
+                     },
+                     {
+                         "id":  "20261216_027",
+                         "title":  "习近平出席特朗普举行的晚宴",
+                         "summary":  "【百度热搜】习近平出席特朗普举行的晚宴",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-16",
+                         "time":  "06:39",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E7%9A%84%E6%99%9A%E5%AE%B4",
+                         "likes":  268269,
+                         "comments":  14903
+                     },
+                     {
+                         "id":  "20261216_026",
+                         "title":  "特朗普：不支持台湾地区领导人的举动",
+                         "summary":  "【今日头条】特朗普：不支持台湾地区领导人的举动",
+                         "source":  "今日头条",
+                         "date":  "2026-12-16",
+                         "time":  "04:22",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.toutiao.com/trending/7719751470836518410/",
+                         "likes":  287749,
+                         "comments":  23979
+                     },
+                     {
                          "id":  "20261216_046",
                          "title":  "浙大博士生称解决JEPA可信吗",
                          "summary":  "【bilibili 热搜】浙大博士生称解决JEPA可信吗",
@@ -3505,5 +3550,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-16T13:02:59+08:00"
+    "updated_at":  "2026-12-16T15:02:33+08:00"
 }

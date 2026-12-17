@@ -181,6 +181,52 @@
                          "date":  "2026-12-15"
                      },
                      {
+                         "id":  "20261218_058",
+                         "title":  "执行悬赏令上淘宝了",
+                         "summary":  "【百度热搜】执行悬赏令上淘宝了",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-18",
+                         "time":  "20:26",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E6%89%A7%E8%A1%8C%E6%82%AC%E8%B5%8F%E4%BB%A4%E4%B8%8A%E6%B7%98%E5%AE%9D%E4%BA%86",
+                         "likes":  35180,
+                         "comments":  5025
+                     },
+                     {
+                         "id":  "20261218_050",
+                         "title":  "杀戮尖塔2 人类队大战AI队",
+                         "summary":  "【bilibili 热搜】杀戮尖塔2 人类队大战AI队",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-18",
+                         "time":  "04:10",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E6%9D%80%E6%88%AE%E5%B0%96%E5%A1%942+%E4%BA%BA%E7%B1%BB%E9%98%9F%E5%A4%A7%E6%88%98AI%E9%98%9F",
+                         "likes":  113983,
+                         "comments":  9498
+                     },
+                     {
+                         "id":  "20261218_046",
+                         "title":  "“鸭脖大王”急了 花2.6亿买鸡",
+                         "summary":  "【百度热搜】“鸭脖大王”急了 花2.6亿买鸡",
+                         "source":  "百度热搜",
+                         "date":  "2026-12-18",
+                         "time":  "20:02",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差",
+                                      "爆款"
+                                  ],
+                         "url":  "https://www.baidu.com/s?wd=%E2%80%9C%E9%B8%AD%E8%84%96%E5%A4%A7%E7%8E%8B%E2%80%9D%E6%80%A5%E4%BA%86+%E8%8A%B12.6%E4%BA%BF%E4%B9%B0%E9%B8%A1",
+                         "likes":  140634,
+                         "comments":  7401
+                     },
+                     {
                          "id":  "20261218_059",
                          "title":  "荣梓杉被刑拘",
                          "summary":  "【bilibili 热搜】荣梓杉被刑拘",
@@ -3297,5 +3343,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-18T01:02:42+08:00"
+    "updated_at":  "2026-12-18T02:02:55+08:00"
 }

@@ -180,6 +180,36 @@
                          "date":  "2026-12-21"
                      },
                      {
+                         "id":  "20261224_028",
+                         "title":  "巴黎签下哈兰德可能性多大",
+                         "summary":  "【bilibili 热搜】巴黎签下哈兰德可能性多大",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-24",
+                         "time":  "08:56",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E5%B7%B4%E9%BB%8E%E7%AD%BE%E4%B8%8B%E5%93%88%E5%85%B0%E5%BE%B7%E5%8F%AF%E8%83%BD%E6%80%A7%E5%A4%9A%E5%A4%A7",
+                         "likes":  293411,
+                         "comments":  32601
+                     },
+                     {
+                         "id":  "20261224_014",
+                         "title":  "歼-35AE为何受外贸市场关注",
+                         "summary":  "【bilibili 热搜】歼-35AE为何受外贸市场关注",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-24",
+                         "time":  "04:58",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E6%AD%BC-35AE%E4%B8%BA%E4%BD%95%E5%8F%97%E5%A4%96%E8%B4%B8%E5%B8%82%E5%9C%BA%E5%85%B3%E6%B3%A8",
+                         "likes":  406505,
+                         "comments":  81301
+                     },
+                     {
                          "id":  "20261224_034",
                          "title":  "Knight荣获2026年度MVP",
                          "summary":  "【bilibili 热搜】Knight荣获2026年度MVP",
@@ -2828,5 +2858,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-24T10:04:41+08:00"
+    "updated_at":  "2026-12-24T11:06:58+08:00"
 }

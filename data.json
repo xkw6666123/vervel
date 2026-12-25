@@ -212,6 +212,66 @@
                          "date":  "2026-12-22"
                      },
                      {
+                         "id":  "20261225_038",
+                         "title":  "雷军点错了直播间",
+                         "summary":  "【微博】雷军点错了直播间",
+                         "source":  "微博",
+                         "date":  "2026-12-25",
+                         "time":  "04:46",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%82%B9%E9%94%99%E4%BA%86%E7%9B%B4%E6%92%AD%E9%97%B4%23",
+                         "likes":  195518,
+                         "comments":  21724
+                     },
+                     {
+                         "id":  "20261225_017",
+                         "title":  "哈利波特",
+                         "summary":  "【微博】哈利波特",
+                         "source":  "微博",
+                         "date":  "2026-12-25",
+                         "time":  "10:49",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9",
+                         "likes":  363358,
+                         "comments":  30279
+                     },
+                     {
+                         "id":  "20261225_016",
+                         "title":  "内存SSD降价有多猛",
+                         "summary":  "【bilibili 热搜】内存SSD降价有多猛",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-25",
+                         "time":  "08:32",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E5%86%85%E5%AD%98SSD%E9%99%8D%E4%BB%B7%E6%9C%89%E5%A4%9A%E7%8C%9B",
+                         "likes":  371731,
+                         "comments":  53104
+                     },
+                     {
+                         "id":  "20261225_006",
+                         "title":  "Anthropic被曝买中国生物实验数据",
+                         "summary":  "【bilibili 热搜】Anthropic被曝买中国生物实验数据",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-25",
+                         "time":  "12:42",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=Anthropic%E8%A2%AB%E6%9B%9D%E4%B9%B0%E4%B8%AD%E5%9B%BD%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E6%95%B0%E6%8D%AE",
+                         "likes":  455781,
+                         "comments":  30385
+                     },
+                     {
                          "id":  "20261225_035",
                          "title":  "今年最火小生意两个月赚了上千万",
                          "summary":  "【百度热搜】今年最火小生意两个月赚了上千万",
@@ -3353,5 +3413,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-25T16:02:39+08:00"
+    "updated_at":  "2026-12-25T17:02:17+08:00"
 }

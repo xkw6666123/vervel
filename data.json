@@ -158,6 +158,51 @@
                          "date":  "2026-12-28"
                      },
                      {
+                         "id":  "20261231_050",
+                         "title":  "Anthropic研究员为何惹众怒",
+                         "summary":  "【bilibili 热搜】Anthropic研究员为何惹众怒",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-31",
+                         "time":  "04:10",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=Anthropic%E7%A0%94%E7%A9%B6%E5%91%98%E4%B8%BA%E4%BD%95%E6%83%B9%E4%BC%97%E6%80%92",
+                         "likes":  82127,
+                         "comments":  8212
+                     },
+                     {
+                         "id":  "20261231_039",
+                         "title":  "黎曼猜想成国产AI训练素材",
+                         "summary":  "【bilibili 热搜】黎曼猜想成国产AI训练素材",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-31",
+                         "time":  "06:03",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%88%90%E5%9B%BD%E4%BA%A7AI%E8%AE%AD%E7%BB%83%E7%B4%A0%E6%9D%90",
+                         "likes":  200675,
+                         "comments":  25084
+                     },
+                     {
+                         "id":  "20261231_038",
+                         "title":  "成都AG超玩会战胜长沙TES.A KPL",
+                         "summary":  "【bilibili 热搜】成都AG超玩会战胜长沙TES.A KPL",
+                         "source":  "bilibili 热搜",
+                         "date":  "2026-12-31",
+                         "time":  "04:46",
+                         "tags":  [
+                                      "社会热点",
+                                      "信息差"
+                                  ],
+                         "url":  "https://search.bilibili.com/all?keyword=%E6%88%90%E9%83%BDAG%E8%B6%85%E7%8E%A9%E4%BC%9A+%E9%95%BF%E6%B2%99TES.A",
+                         "likes":  208374,
+                         "comments":  34729
+                     },
+                     {
                          "id":  "20261231_032",
                          "title":  "拆解AI打假论文背后利益链",
                          "summary":  "【bilibili 热搜】拆解AI打假论文背后利益链",
@@ -2688,5 +2733,5 @@
                              "chen_style":  "特朗普：热情期待在华盛顿全程高能"
                          }
                      ],
-    "updated_at":  "2026-12-31T03:02:40+08:00"
+    "updated_at":  "2026-12-31T04:02:26+08:00"
 }
